@@ -21,4 +21,4 @@ A simple text-based Hangman game written in C. The player guesses a word one let
 
 ## Author
 Your Name :
-Kota Vijaya Bhargavi
+Kandimalla Niharika
